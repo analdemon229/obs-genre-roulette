@@ -1,0 +1,11 @@
+<div class="wrap">
+	<div class="pointer"></div>
+
+	<canvas #canvas class="wheel"></canvas>
+
+	<div class="overlay">
+		<div class="label">Выпало:</div>
+		<div class="winner">{{ winner() }}</div>
+		<button #btn class="btn" (click)="spin()" [disabled]="spinning()">КРУТИТЬ</button>
+	</div>
+</div>
